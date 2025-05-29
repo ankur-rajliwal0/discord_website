@@ -1,0 +1,291 @@
+body {
+  background-color: #461c49;
+  color: white;
+}
+.sabsebdadiv {
+  display: flex;
+}
+.uppr {
+  display: flex;
+}
+#search {
+  position: absolute;
+  left: 35%;
+  height: 25px;
+  width: 400px;
+  border-radius: 7px;
+  border-color: transparent;
+  background-color: rgba(255, 255, 255, 0.234);
+}
+::placeholder {
+  color: white;
+}
+.sidebar {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 250px;
+}
+.upicon {
+  display: flex;
+  flex-direction: column;
+}
+#ac {
+  color: white;
+  border: 1px solid #a34fad;
+  background-color: #a34fad;
+  border-radius: 6px;
+  width: 50px;
+  height: 40px;
+  font-size: 30px;
+  text-align: center;
+}
+#home {
+  margin-top: 20px;
+  height: 40px;
+  width: 40px;
+  background-color: rgba(255, 255, 255, 0.234);
+  border-radius: 6px;
+  padding: 5px;
+}
+#dms {
+  margin-top: 20px;
+  height: 40px;
+  width: 40px;
+
+  border-radius: 6px;
+  padding: 5px;
+}
+#ddm {
+  color: white;
+  margin-left: 3px;
+}
+#bell {
+  margin-top: 20px;
+  height: 40px;
+  width: 40px;
+
+  padding: 5px;
+}
+#Activity {
+  color: white;
+}
+.downicon {
+  display: flex;
+  flex-direction: column;
+}
+#plus {
+  margin-left: 3px;
+  height: 40px;
+  width: 40px;
+}
+#profile {
+  margin-top: 7px;
+
+  height: 50px;
+  width: 50px;
+  background-color: pink;
+  border-radius: 40px;
+}
+.sidebar2 {
+  margin-left: 17px;
+  margin-top: 25px;
+  background-color: rgba(255, 255, 255, 0.115);
+  width: 350px;
+  border-radius: 8px 8px;
+}
+#amce {
+  margin-top: 15px;
+  margin-left: 10px;
+  font-size: 25px;
+  font-weight: bolder;
+}
+
+#Channels {
+  font-size: 20px;
+  margin-top: 35px;
+  margin-left: 15px;
+}
+#Annousments {
+  font-size: 20px;
+  margin-top: 15px;
+  padding-left: 15px;
+}
+#Annousments:hover {
+  background-color: rgba(255, 255, 255, 0.46);
+  cursor: pointer;
+}
+#Project {
+  font-size: 20px;
+  margin-top: 10px;
+  padding-left: 15px;
+}
+#Project:hover {
+  background-color: rgba(255, 255, 255, 0.46);
+  cursor: pointer;
+}
+#team {
+  font-size: 20px;
+  margin-top: 10px;
+  padding-left: 15px;
+}
+#team:hover {
+  background-color: rgba(255, 255, 255, 0.46);
+  cursor: pointer;
+}
+.sidebar3 {
+  margin-top: 25px;
+  background-color: white;
+  width: 100%;
+  border-radius: 5px;
+}
+#PROJECT_GIZMO {
+  display: none;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+#gizmo {
+  margin-left: 20px;
+  margin-top: 15px;
+  color: black;
+  font-size: 25px;
+  font-weight: bolder;
+  margin-bottom: 20px;
+  float: left;
+}
+.jj {
+  margin-right: 40px;
+  margin-top: 10px;
+}
+#pn {
+  gap: 100px;
+  height: 35px;
+}
+#headphone {
+  height: 20px;
+  margin-left: 5px;
+  margin-bottom: 6px;
+}
+#paper {
+  height: 25px;
+  margin-left: 5px;
+  margin-bottom: 4px;
+}
+.google {
+  display: flex;
+}
+
+#ggl {
+  width: 40px;
+  margin-left: 25px;
+}
+#calander {
+  margin-left: 10px;
+  color: black;
+  font-weight: bold;
+}
+#meeting {
+  margin-top: -20px;
+  margin-left: 100px;
+  color: slateblue;
+  font-weight: bold;
+}
+#time {
+  margin-left: 100px;
+  color: black;
+}
+.hhd {
+  display: flex;
+}
+#hdphn {
+  width: 30px;
+  padding: 7px;
+  background-color: green;
+  border-radius: 10px;
+  margin-left: 25px;
+  margin-top: 35px;
+}
+#Huddle {
+  color: black;
+  margin-left: 11 px;
+  margin-top: 40px;
+  font-weight: bold;
+}
+#inn {
+  color: black;
+  margin-left: 85px;
+  margin-top: -20px;
+}
+.inputtype {
+  display: flex;
+  margin-top: 370px;
+}
+
+#srch {
+  margin-left: 25px;
+  width: 95%;
+  height: 40px;
+  border-radius: 10px;
+}
+#send {
+  margin-left: -50px;
+  margin-top: 5px;
+  width: 35px;
+  height: 35px;
+}
+.ANNOUSMENTS {
+  color: black;
+  display: none;
+}
+.rules {
+  color: black;
+  margin: 50px;
+  font-size: 50px;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 700;
+  margin-left: 20px;
+}
+#dd1 {
+  font-size: 20px;
+  color: black;
+}
+#dd2 {
+  margin-top: 10px;
+  font-size: 20px;
+  color: black;
+}
+#dd3 {
+  margin-top: 10px;
+  font-size: 20px;
+  color: black;
+}
+#dd4 {
+  margin-top: 10px;
+  font-size: 20px;
+  color: black;
+}
+#dd5 {
+  margin-top: 10px;
+  font-size: 20px;
+  color: black;
+}
+#dd6 {
+  margin-top: 10px;
+  font-size: 20px;
+  color: black;
+}
+#dd7 {
+  margin-top: 10px;
+  font-size: 20px;
+  color: black;
+}
+#dd8 {
+  margin-top: 10px;
+  font-size: 20px;
+  color: black;
+}
+#marketing {
+  display: none;
+}
